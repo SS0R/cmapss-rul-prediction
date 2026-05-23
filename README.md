@@ -11,6 +11,8 @@ The Commerical Modular Aero-Propulsion System Simulation (CMAPPSS) is a NASA sim
 - **setting1-setting3**: ID number identifying the engine
 - **s1-s21**: Various physical measurements taken from the engine each cycle.
 
+The data also contains the Remaining Useful Life (RUL) dataframe which is a list of every engine RUL at its stopping point. For example, there are 192 rows for engine 1 in the train data. Looking at the RUL dataframe at index 0, we can see there is 112 remaining cycles. This means the engine would fail at 304 cycles (192 + 112).
+
 [CMAPSS Data Download](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data)
 
 ## Approach
@@ -18,6 +20,10 @@ In progress
 
 ## Results
 In progress
+Limitations:
+- window size (chose 30 because of literature)
+- trained on simulation data
+
 
 ## Requirements
 - torch
